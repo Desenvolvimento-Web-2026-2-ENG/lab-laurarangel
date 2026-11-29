@@ -1,46 +1,53 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="description" content="Exemplo de págima ">
+    <meta name="description" content="Exemplo de página de contato para atendimento da equipe de suporte.">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Exemplo de HTML </title>
+    <title>Área de Contato do Cliente - Suporte Tech</title>
 </head>
 <body>
     <header>
-        <div class="titulo">Área de Contato do Cliente</div>
+        <h1>Área de Contato do Cliente</h1>
         <nav>
-            <a href="#">Ajuda</a> | <a href="#">Sair</a>
+            <a href="#">Ajuda</a> |
+            <a href="#">Sair</a>
         </nav>
-   </header>
+    </header>
 
     <main>
-        <h1> Envie sua mensagem para a nossa equipe de suporte backend</h1>
-        
+        <h2>Envie sua mensagem para a nossa equipe de suporte backend</h2>
+
         <form action="/enviar" method="POST">
-             <label for="nome">Nome:</label>
-             <input type="text" id="nome" name="nome" required minlength="3"><br><br>
-             <label for="email">Email:</label>
-             <input type="email" id="email" name="email" required minlength="5"><br><br>
-             <label for="celular">Telefone Celular:</label>
-             <input type="text" id="celular" name="celular" pattern="[0-9]{11}" required><br><br>
-             <label for="msg">Mensagem:</label>
-             <textarea id="msg" name="msg"></textarea><br><br>
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" required minlength="3">
+            <br><br>
 
-            <input type="button" value="Disparar Dados">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <br><br>
+
+            <label for="celular">Telefone Celular:</label>
+            <input type="tel" id="celular" name="celular" required pattern="[0-9]{11}">
+            <br><br>
+
+            <label for="msg">Mensagem:</label>
+            <textarea id="msg" name="msg"></textarea>
+            <br><br>
+
+            <button type="submit">Disparar Dados</button>
         </form>
-   </main>
+    </main>
 
-   <footer>
+    <footer>
         Suporte Tech 2026
     </footer>
+
+    <p>
+        <a href="../../index.html">← Voltar ao Portfólio Central</a>
+    </p>
+
+    <hr>
 </body>
 </html>
-
-<p>
-    <a href="../../index.html">
-        ← Voltar ao Portfólio Central
-    </a>
-</p>
-
-<hr>
